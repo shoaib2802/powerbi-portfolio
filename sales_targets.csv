@@ -1,0 +1,181 @@
+Month,Year,Region,Category,RevenueTarget,ProfitTarget
+January,2023,South Asia,Technology,500000,100000
+January,2023,South Asia,Furniture,150000,30000
+January,2023,South Asia,Stationery,50000,15000
+January,2023,North,Technology,400000,80000
+January,2023,North,Furniture,120000,24000
+January,2023,North,Stationery,40000,12000
+January,2023,South,Technology,350000,70000
+January,2023,South,Furniture,100000,20000
+January,2023,South,Stationery,35000,10500
+January,2023,East,Technology,300000,60000
+January,2023,East,Furniture,90000,18000
+January,2023,East,Stationery,30000,9000
+January,2023,West,Technology,380000,76000
+January,2023,West,Furniture,110000,22000
+January,2023,West,Stationery,38000,11400
+February,2023,South Asia,Technology,520000,104000
+February,2023,South Asia,Furniture,160000,32000
+February,2023,South Asia,Stationery,52000,15600
+February,2023,North,Technology,420000,84000
+February,2023,North,Furniture,125000,25000
+February,2023,North,Stationery,42000,12600
+February,2023,South,Technology,370000,74000
+February,2023,South,Furniture,105000,21000
+February,2023,South,Stationery,37000,11100
+February,2023,East,Technology,320000,64000
+February,2023,East,Furniture,95000,19000
+February,2023,East,Stationery,32000,9600
+February,2023,West,Technology,400000,80000
+February,2023,West,Furniture,115000,23000
+February,2023,West,Stationery,40000,12000
+March,2023,South Asia,Technology,550000,110000
+March,2023,South Asia,Furniture,170000,34000
+March,2023,South Asia,Stationery,55000,16500
+March,2023,North,Technology,450000,90000
+March,2023,North,Furniture,130000,26000
+March,2023,North,Stationery,45000,13500
+March,2023,South,Technology,400000,80000
+March,2023,South,Furniture,110000,22000
+March,2023,South,Stationery,40000,12000
+March,2023,East,Technology,350000,70000
+March,2023,East,Furniture,100000,20000
+March,2023,East,Stationery,35000,10500
+March,2023,West,Technology,420000,84000
+March,2023,West,Furniture,120000,24000
+March,2023,West,Stationery,42000,12600
+April,2023,South Asia,Technology,580000,116000
+April,2023,South Asia,Furniture,175000,35000
+April,2023,South Asia,Stationery,58000,17400
+April,2023,North,Technology,480000,96000
+April,2023,North,Furniture,135000,27000
+April,2023,North,Stationery,48000,14400
+April,2023,South,Technology,420000,84000
+April,2023,South,Furniture,115000,23000
+April,2023,South,Stationery,42000,12600
+April,2023,East,Technology,370000,74000
+April,2023,East,Furniture,105000,21000
+April,2023,East,Stationery,37000,11100
+April,2023,West,Technology,440000,88000
+April,2023,West,Furniture,125000,25000
+April,2023,West,Stationery,44000,13200
+May,2023,South Asia,Technology,600000,120000
+May,2023,South Asia,Furniture,180000,36000
+May,2023,South Asia,Stationery,60000,18000
+May,2023,North,Technology,500000,100000
+May,2023,North,Furniture,140000,28000
+May,2023,North,Stationery,50000,15000
+May,2023,South,Technology,450000,90000
+May,2023,South,Furniture,120000,24000
+May,2023,South,Stationery,45000,13500
+May,2023,East,Technology,400000,80000
+May,2023,East,Furniture,110000,22000
+May,2023,East,Stationery,40000,12000
+May,2023,West,Technology,480000,96000
+May,2023,West,Furniture,130000,26000
+May,2023,West,Stationery,48000,14400
+June,2023,South Asia,Technology,650000,130000
+June,2023,South Asia,Furniture,190000,38000
+June,2023,South Asia,Stationery,65000,19500
+June,2023,North,Technology,550000,110000
+June,2023,North,Furniture,150000,30000
+June,2023,North,Stationery,55000,16500
+June,2023,South,Technology,500000,100000
+June,2023,South,Furniture,130000,26000
+June,2023,South,Stationery,50000,15000
+June,2023,East,Technology,450000,90000
+June,2023,East,Furniture,120000,24000
+June,2023,East,Stationery,45000,13500
+June,2023,West,Technology,520000,104000
+June,2023,West,Furniture,140000,28000
+June,2023,West,Stationery,52000,15600
+July,2023,South Asia,Technology,700000,140000
+July,2023,South Asia,Furniture,200000,40000
+July,2023,South Asia,Stationery,70000,21000
+July,2023,North,Technology,600000,120000
+July,2023,North,Furniture,160000,32000
+July,2023,North,Stationery,60000,18000
+July,2023,South,Technology,550000,110000
+July,2023,South,Furniture,140000,28000
+July,2023,South,Stationery,55000,16500
+July,2023,East,Technology,500000,100000
+July,2023,East,Furniture,130000,26000
+July,2023,East,Stationery,50000,15000
+July,2023,West,Technology,580000,116000
+July,2023,West,Furniture,155000,31000
+July,2023,West,Stationery,58000,17400
+August,2023,South Asia,Technology,750000,150000
+August,2023,South Asia,Furniture,210000,42000
+August,2023,South Asia,Stationery,75000,22500
+August,2023,North,Technology,650000,130000
+August,2023,North,Furniture,170000,34000
+August,2023,North,Stationery,65000,19500
+August,2023,South,Technology,600000,120000
+August,2023,South,Furniture,150000,30000
+August,2023,South,Stationery,60000,18000
+August,2023,East,Technology,550000,110000
+August,2023,East,Furniture,140000,28000
+August,2023,East,Stationery,55000,16500
+August,2023,West,Technology,620000,124000
+August,2023,West,Furniture,165000,33000
+August,2023,West,Stationery,62000,18600
+September,2023,South Asia,Technology,800000,160000
+September,2023,South Asia,Furniture,220000,44000
+September,2023,South Asia,Stationery,80000,24000
+September,2023,North,Technology,700000,140000
+September,2023,North,Furniture,180000,36000
+September,2023,North,Stationery,70000,21000
+September,2023,South,Technology,650000,130000
+September,2023,South,Furniture,160000,32000
+September,2023,South,Stationery,65000,19500
+September,2023,East,Technology,600000,120000
+September,2023,East,Furniture,150000,30000
+September,2023,East,Stationery,60000,18000
+September,2023,West,Technology,680000,136000
+September,2023,West,Furniture,175000,35000
+September,2023,West,Stationery,68000,20400
+October,2023,South Asia,Technology,850000,170000
+October,2023,South Asia,Furniture,230000,46000
+October,2023,South Asia,Stationery,85000,25500
+October,2023,North,Technology,750000,150000
+October,2023,North,Furniture,190000,38000
+October,2023,North,Stationery,75000,22500
+October,2023,South,Technology,700000,140000
+October,2023,South,Furniture,170000,34000
+October,2023,South,Stationery,70000,21000
+October,2023,East,Technology,650000,130000
+October,2023,East,Furniture,160000,32000
+October,2023,East,Stationery,65000,19500
+October,2023,West,Technology,720000,144000
+October,2023,West,Furniture,185000,37000
+October,2023,West,Stationery,72000,21600
+November,2023,South Asia,Technology,900000,180000
+November,2023,South Asia,Furniture,240000,48000
+November,2023,South Asia,Stationery,90000,27000
+November,2023,North,Technology,800000,160000
+November,2023,North,Furniture,200000,40000
+November,2023,North,Stationery,80000,24000
+November,2023,South,Technology,750000,150000
+November,2023,South,Furniture,180000,36000
+November,2023,South,Stationery,75000,22500
+November,2023,East,Technology,700000,140000
+November,2023,East,Furniture,170000,34000
+November,2023,East,Stationery,70000,21000
+November,2023,West,Technology,780000,156000
+November,2023,West,Furniture,195000,39000
+November,2023,West,Stationery,78000,23400
+December,2023,South Asia,Technology,1000000,200000
+December,2023,South Asia,Furniture,260000,52000
+December,2023,South Asia,Stationery,100000,30000
+December,2023,North,Technology,900000,180000
+December,2023,North,Furniture,220000,44000
+December,2023,North,Stationery,90000,27000
+December,2023,South,Technology,850000,170000
+December,2023,South,Furniture,200000,40000
+December,2023,South,Stationery,85000,25500
+December,2023,East,Technology,800000,160000
+December,2023,East,Furniture,190000,38000
+December,2023,East,Stationery,80000,24000
+December,2023,West,Technology,880000,176000
+December,2023,West,Furniture,215000,43000
+December,2023,West,Stationery,88000,26400

@@ -1,0 +1,129 @@
+# DAX Measures Reference
+# Power BI Portfolio – Sales & Revenue Dashboard
+# Copy-paste these into Power BI Desktop → New Measure
+
+# ─────────────────────────────────────────────
+# TABLE: Sales (from sales_data.csv)
+# ─────────────────────────────────────────────
+
+## CORE REVENUE MEASURES
+
+Total Revenue =
+SUM(Sales[Revenue])
+
+Total Profit =
+SUM(Sales[Profit])
+
+Total Orders =
+COUNTROWS(Sales)
+
+Total Quantity =
+SUM(Sales[Quantity])
+
+Profit Margin % =
+DIVIDE([Total Profit], [Total Revenue], 0) * 100
+
+Average Order Value =
+DIVIDE([Total Revenue], [Total Orders], 0)
+
+Average Discount % =
+AVERAGEX(Sales, Sales[Discount]) * 100
+
+## TIME INTELLIGENCE MEASURES
+
+Revenue MTD =
+TOTALMTD([Total Revenue], Sales[OrderDate])
+
+Revenue QTD =
+TOTALQTD([Total Revenue], Sales[OrderDate])
+
+Revenue YTD =
+TOTALYTD([Total Revenue], Sales[OrderDate])
+
+Revenue LY =
+CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(Sales[OrderDate]))
+
+Revenue YoY Growth % =
+DIVIDE([Total Revenue] - [Revenue LY], [Revenue LY], 0) * 100
+
+Revenue MoM Growth % =
+VAR CurrentMonth = [Total Revenue]
+VAR PrevMonth = CALCULATE([Total Revenue], DATEADD(Sales[OrderDate], -1, MONTH))
+RETURN DIVIDE(CurrentMonth - PrevMonth, PrevMonth, 0) * 100
+
+Rolling 3M Revenue =
+CALCULATE(
+    [Total Revenue],
+    DATESINPERIOD(Sales[OrderDate], LASTDATE(Sales[OrderDate]), -3, MONTH)
+)
+
+## TARGET vs ACTUAL MEASURES (uses sales_targets.csv)
+
+Revenue Target =
+SUM(Targets[RevenueTarget])
+
+Profit Target =
+SUM(Targets[ProfitTarget])
+
+Revenue vs Target % =
+DIVIDE([Total Revenue], [Revenue Target], 0) * 100
+
+Revenue Gap =
+[Total Revenue] - [Revenue Target]
+
+Target Achievement Status =
+IF([Revenue vs Target %] >= 100, "✅ On Track",
+IF([Revenue vs Target %] >= 85, "⚠️ At Risk", "❌ Below Target"))
+
+## RANKING MEASURES
+
+Revenue Rank by Product =
+RANKX(
+    ALLSELECTED(Sales[Product]),
+    [Total Revenue],
+    ,
+    DESC,
+    DENSE
+)
+
+Top 5 Products Flag =
+IF([Revenue Rank by Product] <= 5, "Top 5", "Others")
+
+## CUSTOMER MEASURES
+
+Unique Customers =
+DISTINCTCOUNT(Sales[CustomerName])
+
+Revenue per Customer =
+DIVIDE([Total Revenue], [Unique Customers], 0)
+
+Corporate Revenue % =
+DIVIDE(
+    CALCULATE([Total Revenue], Sales[CustomerSegment] = "Corporate"),
+    [Total Revenue],
+    0
+) * 100
+
+## CONDITIONAL FORMATTING HELPERS
+# Use these in conditional formatting rules
+
+Profit Color =
+IF([Profit Margin %] >= 25, "#27ae60",
+IF([Profit Margin %] >= 15, "#f39c12", "#e74c3c"))
+
+Growth Color =
+IF([Revenue YoY Growth %] > 0, "#27ae60", "#e74c3c")
+
+# ─────────────────────────────────────────────
+# USAGE TIPS
+# ─────────────────────────────────────────────
+# 1. Create a Date table and mark it as Date Table:
+#    DateTable = CALENDARAUTO()
+#    Then add Year, Month, Quarter, MonthNo columns.
+#
+# 2. Relationships:
+#    Sales[OrderDate] → DateTable[Date]  (Many-to-One)
+#    Targets[Month+Year+Region+Category] → linked via a composite
+#    or use a bridge key column.
+#
+# 3. For slicers use: Region, Category, CustomerSegment, Year, Month

@@ -1,0 +1,15 @@
+# Power BI files (large binary — add only if you want to version the .pbix)
+# *.pbix
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Screenshots placeholder (add your own)
+screenshots/*.png
+screenshots/*.jpg
+!screenshots/.gitkeep
+
+# Temp files
+*.tmp
+*.bak
